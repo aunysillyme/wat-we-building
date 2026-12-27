@@ -1,6 +1,6 @@
 # wat we building?
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme-dev/wat-we-building/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme-dev/wat-we-building)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme/wat-we-building/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme/wat-we-building)
 
 Five questions take a first-time builder from a finish line to a brief, one HTML app, a proof walk and a scoped repair.
 
@@ -132,3 +132,21 @@ Made in a 30-minute live build window for **[Camp AI](https://campai.space)**, S
 Camp AI is run by Cortex Research Group: a theme drops, everyone builds against the clock, then everyone rates everyone. It is the reason this exists, and the 30 minutes is the point.
 
 Shout out to Mansa for running it: [@NFTmansa](https://x.com/NFTmansa) on X, [NFTcolumn](https://github.com/NFTcolumn) on GitHub. The platform itself is open source under MIT: [cortexresearch/camp-ai-platform](https://github.com/cortexresearch/camp-ai-platform).
+
+## Common questions
+
+### What problem does wat we building? solve for AI coding and vibe coding?
+
+Most AI-built apps derail before the first prompt because "done" was never defined. Answering five structured questions (finish line, must-dos, angle, the box, and proof) generates a concrete build brief, scope guardrails, and a proof checklist you can paste into any coding agent.
+
+### Which AI coding tools work with the exported build brief?
+
+You can copy the first message or download `brief.md` for Claude Code, Cursor, Codex, Lovable, Bolt, Gemini CLI, Antigravity, or any chat-based coding assistant.
+
+### Does wat we building? require an account or store my ideas on a server?
+
+No accounts, analytics, or telemetry are used. Your five answers stay in your browser and can be shared via a client-side `#s=` hash URL or exported as Markdown.
+
+### Can it also generate and revise a working single-file HTML prototype?
+
+Yes. Optionally connect to its Cloudflare Worker endpoints (`/plan`, `/build`, `/revise`) to generate an HTML app, walk through each proof check, and trigger scoped repairs tied to a failed must-do.

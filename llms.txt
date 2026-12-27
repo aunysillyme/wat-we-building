@@ -1,0 +1,11 @@
+# wat we building?
+
+> Five questions before your AI builds: turn an idea into a scoped build brief and proof checklist for Claude Code, Cursor, Lovable, or Bolt.
+
+Live app: https://aunysillyme.github.io/wat-we-building/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/wat-we-building/blob/main/README.md): Full feature table (F1-F10), invocation chain, architecture, and common questions.
+- [Frontend source](https://github.com/aunysillyme/wat-we-building/blob/main/index.html): Zero-dependency single-file HTML/JS frontend.
+- [More projects by Auny](https://aunysillyme.dev): Open-source AI tools and web apps by AunySillyMe.
